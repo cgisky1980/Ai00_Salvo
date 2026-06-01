@@ -1,0 +1,18 @@
+[[roles]]
+name = "admin"
+permissions = ["*"]
+
+[[roles]]
+name = "operator"
+permissions = [
+    "vhost:read", "vhost:create", "vhost:update", "vhost:delete",
+    "process:read", "process:start", "process:stop",
+    "plugin:read", "plugin:run",
+    "system:read", "config:read"
+]
+
+[[roles]]
+name = "viewer"
+permissions = [
+    "vhost:read", "process:read", "system:read", "plugin:read", "config:read"
+]

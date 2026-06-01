@@ -1,0 +1,27 @@
+[package]
+name = "ai00-script"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rquickjs = { version = "0.12", features = ["futures", "macro"] }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+sysinfo = { workspace = true }
+dashmap = { workspace = true }
+futures = "0.3"
+sha2 = "0.10"
+
+# Database support
+rusqlite = { version = "0.33", features = ["bundled", "chrono"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+regex = "1"
+
+[dev-dependencies]
+tokio = { workspace = true }

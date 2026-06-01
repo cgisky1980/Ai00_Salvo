@@ -1,0 +1,7 @@
+[[server]]
+listen = 80
+server_name = ["proxy.local"]
+
+[server.proxy]
+enabled = true
+upstream = "http://127.0.0.1:4567"

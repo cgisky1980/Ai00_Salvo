@@ -1,0 +1,44 @@
+[server]
+host = "0.0.0.0"
+port = 80
+https_port = 443
+
+[admin]
+host = "0.0.0.0"
+port = 8088
+path_prefix = "/"
+cors_origins = ["http://localhost:8088"]
+allow_registration = false
+
+[manager]
+process_log_retention = 1000
+system_metrics_interval = 5
+auto_restart = false
+# initial_admin_password = "change-me"  # uncomment and set to override the random generated password
+
+[log]
+level = "info"
+console = true
+console_color = true
+file_enabled = true
+file_dir = "./logs/server"
+file_rotation = "daily"
+file_retention_days = 7
+max_log_size_gb = 1
+access_log_enabled = true
+access_log_dir = "./logs/access"
+vhost_access_logs = true
+json_format = false
+
+[jwt]
+secret = "change-me-in-production"
+access_expires = 900
+refresh_expires = 604800
+
+[vhost]
+config_dir = "./config/vhosts"
+sites_dir = "./sites"
+ssl_dir = "./ssl"
+logs_dir = "./logs/vhosts"
+default_server = "default"
+auto_reload = true

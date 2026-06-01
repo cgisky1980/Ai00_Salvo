@@ -1,0 +1,23 @@
+[[server]]
+listen = 80
+server_name = ["s.ai00-x.com"]
+
+[server.root]
+path = "/tmp/testsite"
+index = [
+    "index.html",
+    "index.htm",
+]
+try_files = true
+
+[server.ssl]
+enabled = true
+port = 443
+acme = true
+provider = "lets_encrypt"
+email = "admin@ai00-x.com"
+accept_tos = true
+domains = ["s.ai00-x.com"]
+force_https = true
+cert_path = "./ssl/testsite/cert.pem"
+key_path = "./ssl/testsite/key.pem"

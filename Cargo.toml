@@ -1,0 +1,31 @@
+[workspace]
+members = ["crates/ai00-salvo", "crates/ai00-shared", "crates/ai00-auth", "crates/ai00-script"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Ai00_Salvo Team"]
+license = "MIT"
+
+[workspace.dependencies]
+salvo = { version = "0.93", features = ["oapi", "jwt-auth", "session", "cors", "compression", "rate-limiter", "logging", "catch-panic", "affix-state", "serve-static", "sse", "websocket", "rustls"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "process", "time", "sync", "fs"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json", "time"] }
+tracing-appender = "0.2"
+chrono = { version = "0.4", features = ["serde"] }
+bcrypt = "0.16"
+jsonwebtoken = "9"
+uuid = { version = "1", features = ["v4", "serde"] }
+dashmap = "6"
+sysinfo = "0.33"
+anyhow = "1"
+thiserror = "2"
+instant-acme = { version = "0.8", default-features = false, features = ["ring", "hyper-rustls"] }
+rustls-pemfile = "2"
+futures-util = "0.3"

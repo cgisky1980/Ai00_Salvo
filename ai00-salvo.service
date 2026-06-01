@@ -1,0 +1,18 @@
+[Unit]
+Description=Ai00_Salvo Web Server Manager
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/Ai00_Salvo
+Environment="RUST_LOG=info"
+ExecStart=/home/ubuntu/Ai00_Salvo/target/release/ai00-salvo
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

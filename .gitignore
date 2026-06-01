@@ -1,0 +1,40 @@
+# Rust build artifacts
+target/
+debug/
+release/
+
+# Node / Web
+web/node_modules/
+web/dist/
+
+# Python virtual env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+.trae/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+
+# SSL certificates and credentials (all private)
+ssl/
+
+# Runtime data
+data/
+
+# Config secrets (keep templates only)
+config/auth.toml
+config/jwt.toml
+
+# Environment
+.env
+.env.local
