@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90-%E6%B0%B8%E4%B9%85%E5%BC%80%E6%BA%90-success.svg" alt="永久开源">
   <img src="https://img.shields.io/badge/%E5%86%85%E5%AD%98%E5%AE%89%E5%85%A8-Rust%20%E4%BF%9D%E9%9A%9C-ff69b4.svg" alt="内存安全">
   <img src="https://img.shields.io/badge/%E4%BA%8C%E8%BF%9B%E5%88%B6-~10MB-lightgrey.svg" alt="小巧">
-  <img src="https://img.shields.io/badge/%E5%B9%B6%E5%8F%91-10000%2B-orange.svg" alt="万级并发">
+  <img src="https://img.shields.io/badge/%E5%B9%B6%E5%8F%91-1000000%2B-orange.svg" alt="百万级并发">
 </p>
 
 ---

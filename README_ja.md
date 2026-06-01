@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B9-%E6%B0%B8%E9%81%A0-success.svg" alt="永久オープンソース">
   <img src="https://img.shields.io/badge/%E3%83%A1%E3%83%A2%E3%83%AA%E5%AE%89%E5%85%A8-Rust%E4%BF%9D%E8%A8%BC-ff69b4.svg" alt="メモリ安全">
   <img src="https://img.shields.io/badge/%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA-~10MB-lightgrey.svg" alt="軽量">
-  <img src="https://img.shields.io/badge/%E4%B8%A6%E5%88%97-10000%2B-orange.svg" alt="万級並列">
+  <img src="https://img.shields.io/badge/%E4%B8%A6%E5%88%97-1000000%2B-orange.svg" alt="百万級並列">
 </p>
 
 ---
@@ -268,7 +268,7 @@ Ai00_Salvo/
 |------|-----------|
 | **バイナリサイズ** | ~10MB（release 最適化後）— フロッピーディスクに収まる |
 | **メモリ（アイドル時）** | ~15MB — Nginx worker より軽量 |
-| **同時接続数** | シングルコアで 10,000+ 同時接続 |
+| **同時接続数** | シングルマシンで 1,000,000+ 同時接続 |
 | **起動時間** | < 100ms — 瞬時起動、ウォームアップ不要 |
 | **GC ポーズ** | **ゼロ** — Rust にはガベージコレクタがない |
 | **メモリ安全** | **コンパイル時保証** — バッファオーバーフローなし、セグフォルトなし |

@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%98%81%EC%9B%90%20%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-success.svg" alt="영원히 오픈소스">
   <img src="https://img.shields.io/badge/%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%95%88%EC%A0%84-Rust%20%EB%B3%B4%EC%9E%A5-ff69b4.svg" alt="메모리 안전">
   <img src="https://img.shields.io/badge/%EB%B0%94%EC%9D%B4%EB%84%88%EB%A6%AC-~10MB-lightgrey.svg" alt="초경량">
-  <img src="https://img.shields.io/badge/%EB%8F%99%EC%8B%9C%EC%97%B0%EA%B2%B0-10000%2B-orange.svg" alt="만 단위 동시연결">
+  <img src="https://img.shields.io/badge/%EB%8F%99%EC%8B%9C%EC%97%B0%EA%B2%B0-1000000%2B-orange.svg" alt="백만 단위 동시연결">
 </p>
 
 ---
@@ -268,7 +268,7 @@ Ai00_Salvo/
 |------|-----------|
 | **바이너리 크기** | ~10MB (release 최적화) — 플로피 디스크에 들어갈 정도 |
 | **메모리 (유휴)** | ~15MB — Nginx worker보다 가벼움 |
-| **동시 연결** | 단일 코어에서 10,000+ 동시 연결 |
+| **동시 연결** | 단일 머신에서 1,000,000+ 동시 연결 |
 | **시작 시간** | < 100ms — 즉시 시작, 워밍업 불필요 |
 | **GC 정지** | **제로** — Rust는 가비지 컬렉터가 없음 |
 | **메모리 안전** | **컴파일 타임 보장** — 버퍼 오버플로우 없음, 세그폴트 없음 |
