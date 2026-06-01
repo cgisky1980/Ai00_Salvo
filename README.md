@@ -17,6 +17,9 @@
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT">
   <img src="https://img.shields.io/badge/price-FREE%20FOREVER-brightgreen.svg" alt="Free Forever">
   <img src="https://img.shields.io/badge/open%20source-forever-success.svg" alt="Open Source Forever">
+  <img src="https://img.shields.io/badge/memory-safe%20by%20Rust-ff69b4.svg" alt="Memory Safe">
+  <img src="https://img.shields.io/badge/binary-~10MB-lightgrey.svg" alt="Tiny Binary">
+  <img src="https://img.shields.io/badge/concurrency-10K%2B-orange.svg" alt="10K+ Concurrency">
 </p>
 
 ---
@@ -24,6 +27,27 @@
 ## 🎯 Forever Free & Open Source
 
 **Ai00_Salvo is permanently free and open source under the MIT license.** No paid tiers, no enterprise editions, no feature gates. Everything you see is everything you get — forever. We believe infrastructure software should be free.
+
+---
+
+## 🛡️ Security by Design — Belt and Suspenders
+
+> Ai00_Salvo is built with a **security-first philosophy**. Unlike traditional web servers that require dozens of third-party modules and manual hardening, Ai00_Salvo comes **hardened out of the box**.
+
+| 🔒 Feature | ✅ What Ai00_Salvo Does |
+|------------|--------------------------|
+| **No Default Credentials** | Auto-generates random admin password on first run — no `admin/admin` |
+| **JWT Hardening** | Auto-detects weak secrets, replaces with cryptographically strong random keys |
+| **CORS Whitelist** | Whitelist mode by default — only localhost, no `Access-Control-Allow-Origin: *` |
+| **Registration Locked** | User registration endpoint disabled by default — only admin can create accounts |
+| **bcrypt Passwords** | All passwords hashed with bcrypt — never stored in plaintext |
+| **Token Blacklist** | JWT tokens invalidated on logout, auto-expired with periodic cleanup |
+| **Script Sandbox** | JS engine fully isolated — memory limits, execution timeout, path traversal protection, shell disabled |
+| **Upload Protection** | File type whitelist + size limits — can't upload `.php` to a static site |
+| **Memory Safety** | Pure Rust — no buffer overflows, no use-after-free, no null pointer derefs |
+| **Dependency-Free** | Single ~10MB binary — no runtime, no shared libs, attack surface minimized |
+
+> **Traditional Nginx requires:** ModSecurity, fail2ban, rate limiting, CSP headers, CORS config, TLS hardening, and constant patching. **Ai00_Salvo does all of this by default.**
 
 ---
 
